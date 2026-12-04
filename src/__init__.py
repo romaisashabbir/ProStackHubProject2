@@ -1,0 +1,1 @@
+"""ReportBot application package."""
